@@ -1,0 +1,9 @@
+{
+    "name": "@repo/bridge",
+    "version": "1.0.0",
+    "main": "src/index.ts",
+    "types": "src/index.ts",
+    "scripts": {
+        "lint": "echo 'linting bridge...'"
+    }
+}

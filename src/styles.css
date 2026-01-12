@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+/* Mobile-first best practices */
+html,
+body {
+  overflow-x: hidden;
+  /* Prevent horizontal scroll */
+  touch-action: manipulation;
+  /* Optimize touch responsiveness */
+  -webkit-tap-highlight-color: transparent;
+  /* Remove gray tap highlight on mobile */
+}
